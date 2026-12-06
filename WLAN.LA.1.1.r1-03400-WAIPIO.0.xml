@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+    <remote fetch="https://git.codelinaro.org/clo/la" name="clo-la"/>
+    <default remote="clo-la" revision="dummy_revision" sync-c="true" sync-tags="false"/>
+    <project remote="clo-la" name="platform/hardware/qcom/wlan" path="hardware/qcom/wlan" revision="1ded07a778850294b30f9e045b4fd140d8a6aee0" upstream="refs/heads/wlan-aosp.lnx.15.0.r6-rel"/>
+    <project remote="clo-la" name="platform/system/qcom" path="vendor/qcom/opensource/softap" revision="af6c12786bd66fb2d4f205d223085b7179020692" upstream="refs/heads/wlan-service-mcc.lnx.1.0.r67-rel"/>
+    <project remote="clo-la" name="platform/vendor/qcom-opensource/wlan/fw-api" path="vendor/qcom/opensource/wlan/fw-api" revision="abe4ef415de7c7f8a93c86cce9caa382aefc9bfe" upstream="refs/heads/wlan-api.lnx.1.0.r252-rel"/>
+    <project remote="clo-la" name="platform/vendor/qcom-opensource/wlan/platform" path="vendor/qcom/opensource/wlan/platform" revision="c51897147e73d342d2803214583deae1050a2470" upstream="refs/heads/wlan-platform.lnx.2.0.r5-rel"/>
+    <project remote="clo-la" name="platform/vendor/qcom-opensource/wlan/qca-wifi-host-cmn" path="vendor/qcom/opensource/wlan/qca-wifi-host-cmn" revision="11180c1960aff5a48518cf79f648ebc55dec66d7" upstream="refs/heads/wlan-cmn.driver.lnx.2.0.9.r12-rel"/>
+    <project remote="clo-la" name="platform/vendor/qcom-opensource/wlan/qcacld-3.0" path="vendor/qcom/opensource/wlan/qcacld-3.0" revision="8c7c5637b041595d470f5b5f422e3e6654aa92d5" upstream="refs/heads/wlan-cld3.driver.lnx.2.0.9.r12-rel"/>
+    <project remote="clo-la" name="platform/vendor/qcom-opensource/wlan/utils/sigma-dut" path="vendor/qcom/opensource/wlan/utils/sigma-dut" revision="455ad22f11a9cf4130acb9a8b53fd7ae769fe532" upstream="refs/heads/wlan-service-mcc.lnx.1.0.r67-rel"/>
+    <project remote="clo-la" name="platform/vendor/qcom-opensource/wlan/wlan-devicetree" path="vendor/qcom/opensource/wlan/wlan-devicetree" revision="98f3dc18381e8a86df89f04b200281b3ac26c1e5" upstream="refs/heads/wlan-platform.lnx.2.0.r5-rel"/>
+    <project remote="clo-la" name="platform/vendor/qcom/wlan" path="device/qcom/wlan" revision="d39055b1ec62ea07725f0ecbf82fdb56b92f00ea" upstream="refs/heads/wlan-service-mcc.lnx.1.0.r67-rel">
+        <linkfile dest="vendor/qcom/defs/product-defs/vendor/wlan_techpack.mk" src="wlan_techpack.mk"/>
+    </project>
+</manifest>
